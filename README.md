@@ -1,0 +1,3 @@
+Do a aclorie aåp tracker with a questionnare first then login and real snap detection ai google fit and a page for step tracking abd friend adding and group you can see friends calories and carbs fat vitamin and more and steps and if youre in free tier you get daily 3 snaps if youre in por you get unlimited snaps abd use revenucat for real payment and pls do two owner accounts luqmaan1007@hotmail.com
+password luqmaan@123 second owner fardowsah994@gmail.com
+password Ganacsi@2026 those two owners get unlimoted snaps everything free.and do a backend with ts and python make sure no mock data or seeded things or simulated no demo app
